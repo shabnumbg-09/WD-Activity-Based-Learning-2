@@ -1,0 +1,98 @@
+ * {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+header,
+footer {
+  background: linear-gradient(lightgreen, seagreen);
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+nav {
+  background: #333;
+  padding: 12px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+main {
+  width: 85%;
+  margin: auto;
+}
+
+section {
+  background: white;
+  padding: 15px;
+  margin: 15px 0;
+  border: 1px solid lightgray;
+}
+
+.welcome {
+  text-align: center;
+}
+
+.welcome img {
+  width: 200px;
+  max-width: 100%;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.card {
+  background: #e5f1e5;
+  padding: 10px;
+}
+
+audio,
+video {
+  display: block;
+  width: 90%;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+input,
+button {
+  padding: 8px;
+  margin: 5px;
+}
+
+button {
+  background: seagreen;
+  color: white;
+  border: 0;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
